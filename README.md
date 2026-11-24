@@ -1,7 +1,5 @@
 <img src="https://i.pinimg.com/originals/bc/6c/17/bc6c171eee288a2f1e124c749303b24e.gif" width="50%" height="50%"/>
 
-## <a href="https://eshaan-dev.vercel.app/">Portfolio Website</a>
-
 ## Tech Stack
 
 <table>
