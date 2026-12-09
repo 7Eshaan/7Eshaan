@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://eshaan-dev.vercel.app/">Website</a> &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/eshaan-dogra">LinkedIn</a> &nbsp;•&nbsp;
   <a href="https://x.com/eshawwn">X</a> &nbsp;•&nbsp;
   <a href="mailto:eshaandogra7@gmail.com">Email</a> &nbsp;•&nbsp;
