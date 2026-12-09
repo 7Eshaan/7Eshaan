@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/bc/6c/17/bc6c171eee288a2f1e124c749303b24e.gif" width="50%" height="50%"/>
+  <img src="https://giphy.com/gifs/halftone-tavis-TiYqjwJaN3Wh2" width="50%" height="50%"/>
 </p>
 
 <h2 align="center">Tech Stack</h2>
